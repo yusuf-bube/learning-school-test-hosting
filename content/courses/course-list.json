@@ -1,0 +1,30 @@
+[
+  {
+    "title": "HTML",
+    "path": "/learn/html/introduction_to_html/introduction"
+  },
+  {
+    "title": "CSS",
+    "path": "/learn/css/introduction_to_css/introduction"
+  },
+  {
+    "title": "Javascript",
+    "path": "/learn/javascript/introduction_to_javascript/introduction"
+  },
+  {
+    "title": "Git",
+    "path": "/learn/git/introduction_to_git/introduction"
+  },
+  {
+    "title": "Reactjs",
+    "path": "/learn/reactjs/introduction_to_reactjs/introduction"
+  },
+  {
+    "title": "Nextjs",
+    "path": "/learn/nextjs/introduction_to_nextjs/introduction"
+  },
+  {
+    "title": "MySQL",
+    "path": "/learn/mysql/introduction_to_mysql/introduction"
+  }
+]
